@@ -1,7 +1,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="whispering-body-first-aid — A home homeopathic first-aid companion of 30 remedies with a symptom finder, dosing guidance and emergency signs, in English, Hindi and Gujarati." width="100%">
+  <img src="assets/readme/card.svg" alt="whispering-body-first-aid: A home homeopathic first-aid companion of 30 remedies with a symptom finder, dosing guidance and emergency signs, in English, Hindi and Gujarati." width="100%">
 </p>
 <!-- visual:end -->
 
