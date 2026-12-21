@@ -161,3 +161,10 @@ alike, in English, Hindi and Gujarati.
   <sub>© 2026 Dr. Sohil Momin · All rights reserved · Licensing: sohilmomin2000@gmail.com</sub><br>
   <sub>This repository contains <b>only the companion app</b>, not the book.</sub>
 </p>
+
+## Tests
+
+```
+node test-node.js
+0 passed, 0 failed
+```

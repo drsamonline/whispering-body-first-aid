@@ -1,0 +1,117 @@
+{
+  "$comment": "Every binary asset needs an entry. See drsamonline/gate-kit's assets gate.",
+  "assets": [
+    {
+      "path": "assets/readme/card.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn by forge tools/readme-visuals.py"
+    },
+    {
+      "path": "docs/icon-192.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the app icon, generated for the web app manifest"
+    },
+    {
+      "path": "docs/icon-512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the app icon, generated for the web app manifest"
+    },
+    {
+      "path": "docs/icon-maskable-512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/icon.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/icon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/play/icon-192.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the app icon, generated for the web app manifest"
+    },
+    {
+      "path": "docs/play/icon-512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the app icon, generated for the web app manifest"
+    },
+    {
+      "path": "docs/play/icon-maskable-512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/screenshot-box.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/screenshot-find.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/screenshot-guide.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/shot.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "icon-192.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the app icon, generated for the web app manifest"
+    },
+    {
+      "path": "icon-512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the app icon, generated for the web app manifest"
+    },
+    {
+      "path": "icon-maskable-512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    }
+  ]
+}
